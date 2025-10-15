@@ -7,24 +7,25 @@ import { HackathonsSection } from "./(section)/hackathons.section";
 import { SkillsSection } from "./(section)/skills.section";
 import { ProjectSection } from "./(section)/projects.section";
 import { ContactSection } from "./(section)/contact.section";
+import { HrLine } from "@/components/ui/hr";
 
 export default function Page() {
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
       <HeroSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <AboutSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <WorkSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <EducationSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <SkillsSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <ProjectSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <HackathonsSection />
-      <hr className="w-11/12 mx-auto" />
+      <HrLine />
       <ContactSection />
     </main>
   );
