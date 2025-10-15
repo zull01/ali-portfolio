@@ -50,7 +50,7 @@ export const ResumeCard = ({
             <AvatarImage
               src={logoUrl}
               alt={altText}
-              className="object-contain"
+              className="object-contain size-9 m-auto"
             />
             <AvatarFallback>{altText[0]}</AvatarFallback>
           </Avatar>

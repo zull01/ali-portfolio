@@ -61,7 +61,7 @@ const Dock = React.forwardRef<HTMLDivElement, DockProps>(
 
 Dock.displayName = "Dock";
 
-export interface DockIconProps {
+export interface DockIconProps extends React.HTMLAttributes<HTMLDivElement> {
   size?: number;
   magnification?: number;
   distance?: number;
@@ -107,7 +107,7 @@ const DockIcon = ({
         "flex aspect-square cursor-pointer items-center justify-center rounded-full",
         className
       )}
-      {...props}
+      {...(props as React.Ref<HTMLDivElement>)}
     >
       {children}
     </motion.div>

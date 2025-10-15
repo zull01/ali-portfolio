@@ -9,7 +9,7 @@ export function ModeToggle() {
 
   return (
     <Button
-      variant="ghost"
+      variant="link"
       type="button"
       size="icon"
       className="px-2"
