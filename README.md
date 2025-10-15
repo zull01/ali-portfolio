@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="Portfolio" src="https://github.com/zull01/ali-portfolio/public/preview.png" width="90%">
+  <img alt="Portfolio" src="https://raw.githubusercontent.com/zull01/ali-portfolio/refs/heads/main/public/preview.png" width="90%">
 </div>
 
 # Mohd Ali — Developer Portfolio
@@ -31,10 +31,10 @@ Focused on scalable, production-ready web applications with **99% uptime** and *
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** Next.js, React, TypeScript, TailwindCSS, Shadcn/UI, Magic UI, GSAP  
-- **Backend:** Node.js, Express.js, REST APIs  
-- **DevOps:** AWS, Docker, Nginx, GitHub Actions, CI/CD  
-- **Design:** Figma, Adobe XD, Photoshop, Illustrator  
+- **Frontend:** Next.js, React, TypeScript, TailwindCSS, Shadcn/UI, Magic UI, GSAP
+- **Backend:** Node.js, Express.js, REST APIs
+- **DevOps:** AWS, Docker, Nginx, GitHub Actions, CI/CD
+- **Design:** Figma, Adobe XD, Photoshop, Illustrator
 
 ---
 
@@ -43,3 +43,4 @@ Focused on scalable, production-ready web applications with **99% uptime** and *
 1. **Clone this repository:**
    ```bash
    git clone https://github.com/zull01/ali-portfolio
+   ```
